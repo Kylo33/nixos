@@ -41,6 +41,7 @@
           mini-pairs
           mini-pick
           mini-surround
+          blink-cmp
           oil-nvim
           kanso-nvim
           indent-o-matic

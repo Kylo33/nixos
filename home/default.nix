@@ -70,6 +70,10 @@
       hexyl
       lagrange
       hyperfine
+      gimp
+      pandoc
+      texliveFull
+      sioyek
 
       search-nvim-lspconfig
       forgejo-cli

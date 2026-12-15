@@ -9,7 +9,7 @@
   programs.ghostty = {
     enable = true;
     settings = {
-      theme = "Kanso Ink";
+      theme = "dark:Kanso Ink,light:Kanso Pearl";
       font-family = "AdwaitaMono Nerd Font";
       font-size = 14;
     };

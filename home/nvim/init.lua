@@ -31,6 +31,11 @@ vim.o.pumheight = 7
 vim.o.pummaxwidth = 80
 vim.o.pumborder = "single"
 
+-- Error messages inline
+vim.diagnostic.config({
+    virtual_text = true,
+})
+
 -- [[ Set up keymaps ]]
 
 vim.keymap.set({ 't', 'i' }, '<A-h>', '<C-\\><C-n><C-w>h')
@@ -84,6 +89,7 @@ require('mini.pairs').setup()
 require('mini.pick').setup()
 require('oil').setup()
 require('kanso').setup()
+require('blink.cmp').setup({ signature = { enabled = true } })
 
 vim.cmd.colorscheme('kanso')
 
@@ -104,6 +110,7 @@ vim.lsp.enable({
     'hls',
     'tsc',
     'biome',
+    'ruby_lsp',
 })
 
 vim.lsp.config('clangd', {
